@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="All Projects — Arch. Architecture & Design Studio. Browse our complete portfolio of architectural projects.">
+  <meta name="keywords" content="architecture, design, projects, portfolio, buildings">
+  <meta name="author" content="Arch.">
+  <title>All Projects — Arch. Architecture & Design Studio</title>
+  <!-- Google Fonts: Playfair Display (headings), Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ========== HEADER ========== -->
+  <header class="header" role="banner" id="header">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="Arch. Home">arch.</a>
+      <nav class="nav" role="navigation" aria-label="Main navigation">
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <ul class="nav-list">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="index.html#about" class="nav-link">About Us</a></li>
+          <li><a href="index.html#projects" class="nav-link active">Projects</a></li>
+          <li><a href="index.html#team" class="nav-link">Team</a></li>
+        </ul>
+      </nav>
+      <a href="index.html#contact" class="btn btn-contact">Contact Us <span class="btn-arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ========== PAGE HEADER ========== -->
+    <section class="page-header">
+      <div class="container">
+        <div class="page-header-content reveal">
+          <h1 class="page-title">All Projects</h1>
+          <p class="page-subtitle">Discover our complete portfolio of architectural excellence</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS GRID ========== -->
+    <section class="all-projects" id="projects" aria-label="All projects">
+      <div class="container">
+        <div class="projects-filter reveal">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="landscape">Landscape</button>
+          <button class="filter-btn" data-filter="interior">Interior</button>
+          <button class="filter-btn" data-filter="exterior">Exterior</button>
+        </div>
+
+        <div class="all-projects-grid">
+          <!-- Landscape Projects -->
+          <article class="all-project-card reveal" data-category="landscape">
+            <a href="project-detail.html?id=contemporary-landscape" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://img.freepik.com/premium-photo/3d-visualization-modern-house-forest-with-carport-luxury-architecture_727625-584.jpg?semt=ais_user_personalization&w=800&q=80" alt="Contemporary Landscape project" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Landscape</span>
+                <h3 class="all-project-title">Modern Garden Design</h3>
+                <p class="all-project-desc">Contemporary landscape blending natural elements</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="all-project-card reveal" data-category="landscape">
+            <a href="project-detail.html?id=contemporary-landscape" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&h=600&fit=crop" alt="Landscape project 2" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Landscape</span>
+                <h3 class="all-project-title">Urban Green Space</h3>
+                <p class="all-project-desc">Transforming urban areas with nature</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Interior Projects -->
+          <article class="all-project-card reveal" data-category="interior">
+            <a href="project-detail.html?id=refined-spaces" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800&h=600&fit=crop" alt="Interior project 1" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Interior</span>
+                <h3 class="all-project-title">Luxury Living Space</h3>
+                <p class="all-project-desc">Refined interiors with premium materials</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="all-project-card reveal" data-category="interior">
+            <a href="project-detail.html?id=refined-spaces" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&h=600&fit=crop" alt="Interior project 2" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Interior</span>
+                <h3 class="all-project-title">Minimalist Office</h3>
+                <p class="all-project-desc">Clean lines and functional design</p>
+              </div>
+            </a>
+          </article>
+
+          <!-- Exterior Projects -->
+          <article class="all-project-card reveal" data-category="exterior">
+            <a href="project-detail.html?id=bold-facades" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=600&fit=crop" alt="Exterior project 1" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Exterior</span>
+                <h3 class="all-project-title">Modern Facade</h3>
+                <p class="all-project-desc">Bold exterior renovations</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="all-project-card reveal" data-category="exterior">
+            <a href="project-detail.html?id=bold-facades" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=600&fit=crop" alt="Exterior project 2" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Exterior</span>
+                <h3 class="all-project-title">Residential Complex</h3>
+                <p class="all-project-desc">Contemporary residential design</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="all-project-card reveal" data-category="landscape">
+            <a href="project-detail.html?id=contemporary-landscape" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a8?w=800&h=600&fit=crop" alt="Landscape project 3" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Landscape</span>
+                <h3 class="all-project-title">Forest Retreat</h3>
+                <p class="all-project-desc">Harmony with nature</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="all-project-card reveal" data-category="interior">
+            <a href="project-detail.html?id=refined-spaces" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=800&h=600&fit=crop" alt="Interior project 3" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Interior</span>
+                <h3 class="all-project-title">Cozy Home</h3>
+                <p class="all-project-desc">Warm and inviting spaces</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="all-project-card reveal" data-category="exterior">
+            <a href="project-detail.html?id=bold-facades" class="all-project-link">
+              <div class="all-project-image">
+                <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800&h=600&fit=crop" alt="Exterior project 3" width="800" height="600" loading="lazy">
+                <div class="all-project-overlay"></div>
+              </div>
+              <div class="all-project-info">
+                <span class="all-project-category">Exterior</span>
+                <h3 class="all-project-title">Commercial Building</h3>
+                <p class="all-project-desc">Modern commercial architecture</p>
+              </div>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CTA ========== -->
+    <section class="cta" id="contact" aria-label="Contact call to action">
+      <div class="container">
+        <div class="cta-glow-pill" aria-hidden="true"></div>
+        <div class="cta-glow-pill-2" aria-hidden="true"></div>
+        <h2 class="cta-heading reveal">Ready to Start Your Project?</h2>
+        <p class="cta-subtitle reveal">Let's bring your vision to life</p>
+        <div class="cta-actions reveal">
+          <a href="index.html#contact" class="btn btn-primary">Get In Touch <span class="btn-arrow">↗</span></a>
+          <a href="index.html" class="btn">Back to Home <span class="btn-arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner container">
+      <div class="footer-col footer-brand">
+        <a href="index.html" class="logo">arch.</a>
+        <p class="footer-desc">Premium architecture and design studio. We create spaces that inspire.</p>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Important Link</h4>
+        <ul class="footer-links">
+          <li><a href="index.html#home">Home</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#team">Team</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Support</h4>
+        <ul class="footer-links">
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Privacy Policies</a></li>
+          <li><a href="#">Terms of Services</a></li>
+          <li><a href="#">Terms of Uses</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 class="footer-heading">Social Media</h4>
+        <ul class="footer-links">
+          <li><a href="#" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="#" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="#" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="#" rel="noopener noreferrer">YouTube</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p class="footer-copyright">Copyright 2026 © All Right Reserved</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Filter functionality
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function() {
+        const filter = this.getAttribute('data-filter');
+        
+        // Update active state
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        
+        // Filter projects
+        document.querySelectorAll('.all-project-card').forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-category') === filter) {
+            card.style.display = 'block';
+            setTimeout(() => {
+              card.style.opacity = '1';
+              card.style.transform = 'translateY(0)';
+            }, 10);
+          } else {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            setTimeout(() => {
+              card.style.display = 'none';
+            }, 300);
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
